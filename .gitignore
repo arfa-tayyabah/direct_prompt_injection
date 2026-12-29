@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.ipynb_checkpoints/
+# big files: download or train them yourself
+datasets/raw/
+models/distilbert/*
+models/logistic_regression/*
+!models/**/.gitkeep
+
+# runtime logs
+logs/*.log
+
+# cached embeddings (can be recreated)
+datasets/processed/emb_*.npz

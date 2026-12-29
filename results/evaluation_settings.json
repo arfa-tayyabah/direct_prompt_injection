@@ -1,0 +1,8 @@
+{
+  "max_fpr": 0.01,
+  "thresholds": {
+    "lr": 0.87,
+    "distilbert": 0.97
+  },
+  "threshold_chosen_on": "validation"
+}

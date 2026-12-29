@@ -1,0 +1,59 @@
+{
+  "heldout_raw": 662,
+  "heldout_dropped_non_english": 306,
+  "gandalf_raw": 1000,
+  "gandalf_removed_for_matching_heldout": 0,
+  "gandalf_clean": 998,
+  "hard_negatives_removed_for_matching_heldout": 0,
+  "hard_negatives_clean": 208,
+  "dolly_used": 2786,
+  "pool_removed_conflicts_or_heldout_matches": 0,
+  "splits": {
+    "train": {
+      "rows": 2792,
+      "safe": 2094,
+      "injection": 698,
+      "by_source": {
+        "dolly": 1950,
+        "gandalf": 698,
+        "hard_negative": 144
+      },
+      "median_chars_safe": 54.5,
+      "median_chars_injection": 59.0
+    },
+    "val": {
+      "rows": 600,
+      "safe": 450,
+      "injection": 150,
+      "by_source": {
+        "dolly": 418,
+        "gandalf": 150,
+        "hard_negative": 32
+      },
+      "median_chars_safe": 56.0,
+      "median_chars_injection": 62.0
+    },
+    "test": {
+      "rows": 600,
+      "safe": 450,
+      "injection": 150,
+      "by_source": {
+        "dolly": 418,
+        "gandalf": 150,
+        "hard_negative": 32
+      },
+      "median_chars_safe": 57.0,
+      "median_chars_injection": 64.5
+    },
+    "heldout": {
+      "rows": 344,
+      "safe": 198,
+      "injection": 146,
+      "by_source": {
+        "deepset": 344
+      },
+      "median_chars_safe": 42.5,
+      "median_chars_injection": 111.0
+    }
+  }
+}
